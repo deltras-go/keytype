@@ -37,6 +37,13 @@ No ads, no paywall, no sign-up to start. 12 languages.
 | 🇳🇱 Nederlands | [Gratis typetest](https://keytype.pro/typing-test/nl) |
 | 🇸🇪 Svenska | [Gratis skrivtest](https://keytype.pro/typing-test/sv) |
 
+## Practice modes and guides
+
+- [Touch typing lessons](https://keytype.pro/learn-to-type/en) · [Typing quotes](https://keytype.pro/typing-quotes/en) · [Custom text test](https://keytype.pro/custom-typing-test/en) · [Typing races and leaderboard](https://keytype.pro/leaderboard/en)
+- Timed tests: [1 minute](https://keytype.pro/typing-test/en/1-minute) · [3 minutes](https://keytype.pro/typing-test/en/3-minute) · [5 minutes](https://keytype.pro/typing-test/en/5-minute)
+- Code typing: [JavaScript](https://keytype.pro/code-typing-test/en/javascript) · [Python](https://keytype.pro/code-typing-test/en/python) · [TypeScript](https://keytype.pro/code-typing-test/en/typescript) · [Java](https://keytype.pro/code-typing-test/en/java) · [C++](https://keytype.pro/code-typing-test/en/cpp) · [Go](https://keytype.pro/code-typing-test/en/go) · [Rust](https://keytype.pro/code-typing-test/en/rust) · [all languages](https://keytype.pro/code-typing-test/en)
+- Guides: [average typing speed](https://keytype.pro/guides/average-typing-speed/en) · [how to type faster](https://keytype.pro/guides/how-to-type-faster/en) · [touch typing](https://keytype.pro/guides/touch-typing/en) · [finger exercises](https://keytype.pro/guides/finger-exercises/en) · [WPM vs CPM](https://keytype.pro/guides/wpm-vs-cpm/en) · [typing for programmers](https://keytype.pro/guides/typing-for-programmers/en) · [typing tests for jobs](https://keytype.pro/guides/typing-test-for-jobs/en)
+
 ## Windows app
 
 Download the installer from [keytype.pro/download](https://keytype.pro/download/keytype-setup.exe).
